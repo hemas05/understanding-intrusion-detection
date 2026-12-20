@@ -1,0 +1,170 @@
+{
+  "train_rows": 125973,
+  "test_rows": 10000,
+  "classes": [
+    "dos",
+    "normal",
+    "probe",
+    "r2l",
+    "u2r"
+  ],
+  "train_class_dist": {
+    "normal": 67343,
+    "dos": 45927,
+    "probe": 11656,
+    "r2l": 995,
+    "u2r": 52
+  },
+  "test_class_dist": {
+    "normal": 4329,
+    "dos": 3332,
+    "r2l": 1199,
+    "probe": 1053,
+    "u2r": 87
+  },
+  "std_smallest": {
+    "num_outbound_cmds": 0.0,
+    "urgent": 0.014366026620154232,
+    "num_shells": 0.022181128678694182,
+    "root_shell": 0.0366028438397986,
+    "num_failed_logins": 0.04523913898132981,
+    "num_access_files": 0.09936955575066143,
+    "dst_host_srv_diff_host_rate": 0.1125638048811898,
+    "diff_srv_rate": 0.18031440750857486,
+    "dst_host_diff_srv_rate": 0.18892179990461463,
+    "wrong_fragment": 0.2535299859520128
+  },
+  "first_model": {
+    "LinearRegression": -0.02041336856846021,
+    "AdaBoost": 0.7598,
+    "RandomForest": 0.7706,
+    "ExtraTrees": 0.761,
+    "GradientBoost": 0.7682
+  },
+  "second_model": {
+    "AdaBoost": 0.7367,
+    "RandomForest": 0.7587,
+    "ExtraTrees": 0.7566,
+    "GradientBoost": 0.7507
+  },
+  "final_model": {
+    "LinearRegression": -0.0009262522326372036,
+    "AdaBoost": 0.7523,
+    "RandomForest": 0.7618,
+    "ExtraTrees": 0.7679,
+    "GradientBoost": 0.752,
+    "MLPClassifier": 0.4218
+  },
+  "timings_sec": {
+    "first_LinearRegression": 0.17,
+    "first_AdaBoost": 141.37,
+    "first_RandomForest": 0.28,
+    "first_ExtraTrees": 0.27,
+    "first_GradientBoost": 237.2,
+    "second_AdaBoost": 100.29,
+    "second_RandomForest": 0.2,
+    "second_ExtraTrees": 0.21,
+    "second_GradientBoost": 141.43,
+    "final_LinearRegression": 0.04,
+    "final_AdaBoost": 55.29,
+    "final_RandomForest": 0.2,
+    "final_ExtraTrees": 0.15,
+    "final_GradientBoost": 115.04,
+    "final_MLPClassifier": 114.72
+  },
+  "ensemble_selected_features": [
+    "service",
+    "src_bytes",
+    "dst_host_same_srv_rate",
+    "dst_host_serror_rate",
+    "dst_host_same_src_port_rate",
+    "dst_host_diff_srv_rate",
+    "count",
+    "dst_host_srv_count",
+    "diff_srv_rate",
+    "num_compromised",
+    "dst_bytes",
+    "protocol_type",
+    "dst_host_srv_serror_rate",
+    "same_srv_rate",
+    "serror_rate",
+    "dst_host_count",
+    "srv_serror_rate",
+    "dst_host_srv_diff_host_rate",
+    "wrong_fragment",
+    "logged_in"
+  ],
+  "ensemble_feature_count": 20,
+  "dropped_corr_features": [
+    "dst_host_serror_rate",
+    "serror_rate"
+  ],
+  "final_features": [
+    "service",
+    "src_bytes",
+    "dst_host_same_srv_rate",
+    "dst_host_same_src_port_rate",
+    "dst_host_diff_srv_rate",
+    "count",
+    "dst_host_srv_count",
+    "diff_srv_rate",
+    "num_compromised",
+    "dst_bytes",
+    "protocol_type",
+    "dst_host_srv_serror_rate",
+    "same_srv_rate",
+    "dst_host_count",
+    "srv_serror_rate",
+    "dst_host_srv_diff_host_rate",
+    "wrong_fragment",
+    "logged_in"
+  ],
+  "final_feature_count": 18,
+  "best_final_model": "ExtraTrees",
+  "best_classification_report": {
+    "dos": {
+      "precision": 0.9614059269469332,
+      "recall": 0.8373349339735895,
+      "f1-score": 0.8950914340712224,
+      "support": 3332.0
+    },
+    "normal": {
+      "precision": 0.6660841938046068,
+      "recall": 0.9685839685839686,
+      "f1-score": 0.7893448795180723,
+      "support": 4329.0
+    },
+    "probe": {
+      "precision": 0.864247311827957,
+      "recall": 0.610636277302944,
+      "f1-score": 0.7156371730662214,
+      "support": 1053.0
+    },
+    "r2l": {
+      "precision": 0.9464285714285714,
+      "recall": 0.04420350291909925,
+      "f1-score": 0.08446215139442231,
+      "support": 1199.0
+    },
+    "u2r": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 87.0
+    },
+    "accuracy": 0.7679,
+    "macro avg": {
+      "precision": 0.6876332008016137,
+      "recall": 0.4921517365559203,
+      "f1-score": 0.4969071276099877,
+      "support": 10000.0
+    },
+    "weighted avg": {
+      "precision": 0.813170330006502,
+      "recall": 0.7679,
+      "f1-score": 0.7254354704519692,
+      "support": 10000.0
+    }
+  },
+  "total_runtime_sec": 908.96
+}
